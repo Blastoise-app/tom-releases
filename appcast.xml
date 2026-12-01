@@ -3,6 +3,16 @@
     <channel>
         <title>Tom</title>
         <item>
+            <title>0.1.2</title>
+            <pubDate>Mon, 30 Nov 2026 16:45:19 -0800</pubDate>
+            <link>https://trytom.ai</link>
+            <sparkle:version>0.1.2</sparkle:version>
+            <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/Blastoise-app/tom-releases/releases/download/v0.1.2/Tom-0.1.2.zip" length="40240284" type="application/octet-stream" sparkle:edSignature="ZppRaPISGBVxiy3VuzAAHHKU5Ct890P06Mir+D5mb6/FGLGOy97Wk1PS/8+pizcPR5+QVdU71ikBezFW6xEgCQ=="/>
+        </item>
+        <item>
             <title>0.1.1</title>
             <pubDate>Thu, 19 Nov 2026 14:12:29 -0800</pubDate>
             <link>https://trytom.ai</link>
